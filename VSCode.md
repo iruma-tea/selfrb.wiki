@@ -5,5 +5,5 @@
 | 1 | Ruby | - | - |
 | 2 | Ruby Solargraph | 別途、gem install solargraph でインストールする| - |
 | 3 | Vscode rdbg Ruby Debugger | 別途、gem install debug でインストールする | - |
-| 4 | Rufo - Ruby formatter | 別途、gem install rufo でインストールする | - |
+| 4 | ruby-rubocop | 別途、gem install rubocop でインストールする | - |
  
